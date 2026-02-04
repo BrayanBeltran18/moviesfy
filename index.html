@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoviesFy - Catálogo de Películas</title>
+    <meta name="description" content="Explora y descubre películas populares con The Movie Database">
+</head>
+<body>
+    <header>
+        <h1>MoviesFy</h1>
+        <nav>
+            <section>
+                <h2 class="sr-only">Navegación principal</h2>
+                <button id="trendingDayBtn" aria-pressed="true">Populares del Día</button>
+                <button id="trendingWeekBtn">Populares de la Semana</button>
+                <button id="nowPlayingBtn">En Cine Ahora</button>
+            </section>
+        </nav>
+    </header>
+
+    <main>
+        <section id="moviesSection">
+            <h2 id="sectionTitle">Populares del Día</h2>
+            
+            <div id="moviesGrid" role="grid" aria-label="Lista de películas">
+                <!-- Las películas se cargarán dinámicamente aquí -->
+            </div>
+
+            <div id="pagination" class="hidden" role="navigation" aria-label="Paginación">
+                <button id="prevPage" disabled>Anterior</button>
+                <span id="pageInfo">Página 1 de 1</span>
+                <button id="nextPage">Siguiente</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Desarrollado con The Movie Database API</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
