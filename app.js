@@ -229,8 +229,8 @@ class MovieApp {
         if (favorites.length === 0) {
             this.grid.container.innerHTML = `
                 <div class="col-span-full text-center py-12">
-                    <p class="text-gray-400 text-lg">No tienes películas favoritas aún</p>
-                    <p class="text-gray-500 mt-2">Explora las películas y añade tus favoritas</p>
+                    <p class="text-gray-400 text-lg">No tienes películas favoritas todavía</p>
+                    <p class="text-gray-500 mt-2">Echale un ojo a las películas y agrega las que te gusten</p>
                 </div>
             `;
             document.getElementById('pagination').classList.add('hidden');
